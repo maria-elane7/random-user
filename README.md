@@ -4,6 +4,8 @@ Projeto desenvolvido para praticar JavaScript e consumo de APIs.
 
 O aplicativo consulta a API Random User e exibe oito perfis aleatórios de pessoas brasileiras em formato de cartões.
 
+## Link Para o Projeto: https://maria-elane7.github.io/random-user/
+
 ## Funcionalidades
 
 - Consumo da API Random User com `fetch`
@@ -47,4 +49,3 @@ https://randomuser.me/api/?results=8&nat=BR
 ```
 
 Os dados retornados pela API são processados e exibidos dentro do elemento com o identificador `user-container`.
-# random-user
